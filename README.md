@@ -1,0 +1,2 @@
+# Quantum Chip Lab 3.0
+Extract the ZIP. Upload its contents (including media/) to the GitHub repository root, not the ZIP itself. Import the repository into Vercel, use Other framework, root directory ./, and no build command. All assets are local. Indonesian source module retained. Device power values are illustrative, not product measurements. Run `node test.js` locally to reproduce numerical verification; no Node runtime needed for hosting.
